@@ -28,7 +28,7 @@ space_left(){ [ "$(df --output=avail -k / | tail -n 1)" -gt 5242880 ]; }
 
 say "System packages"
 for p in $(read_list essentials.txt); do check "$p (02)" installed "$p"; done
-for p in hyprland xdg-desktop-portal-hyprland kitty hyprlauncher; do check "$p (03)" installed "$p"; done
+for p in hyprland xdg-desktop-portal-hyprland kitty; do check "$p (03)" installed "$p"; done
 check "noctalia (04)" installed noctalia
 check "noctalia-greeter (05)" installed noctalia-greeter
 # a removed package may come back because an app needs it: only count the ones nothing needs

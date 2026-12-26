@@ -26,7 +26,7 @@ App settings, shortcuts and the theme are in a second repo, `dotfiles`. Script 1
    ```
 
 5. Optional: if the check shows no FAIL lines, apply the dotfiles before you restart. Without them you get the
-   default Hyprland: Super+Q opens a terminal, Super+R the launcher, Super+C closes a window.
+   default Hyprland: Super+Q opens a terminal and Super+C closes a window, but there is no launcher or bar.
 
    ```bash
    bash ~/arch-smithy/13-setup-dotfiles.sh
