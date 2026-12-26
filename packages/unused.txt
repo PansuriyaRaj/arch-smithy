@@ -1,0 +1,124 @@
+# What a default CachyOS "No Desktop" install adds and this laptop does not use.
+# Every name here is removed by 01-remove-unused.sh. The setup scripts install what they need after it.
+#
+# NEVER add these here, because no script puts them back:
+#   the shell packages (fish is then your login shell) and plymouth (the boot image needs it):
+#     untick both in the installer instead
+#   fprintd (sudo's login settings use it), usb_modeswitch (internet over USB), pipewire-alsa (sound)
+
+# Files only needed to build extra drivers (VirtualBox, NVIDIA...)
+linux-cachyos-headers
+
+# CachyOS apps
+cachyos-hello
+cachyos-kernel-manager
+cachyos-micro-settings
+cachyos-packageinstaller
+cachyos-wallpapers
+
+# Tools for disk formats we do not use (we use ext4; exfatprogs stays for the external drive)
+btrfs-progs
+xfsprogs
+jfsutils
+f2fs-tools
+nilfs-utils
+nfs-utils
+efitools
+dmraid
+mdadm
+lvm2
+mtools
+fsarchiver
+
+# Network: NetworkManager does this job
+ufw
+ufw-extras
+netctl
+iwd
+dnsmasq
+bind
+ethtool
+modemmanager
+networkmanager-openvpn
+nss-mdns
+xl2tpd
+
+# Bluetooth extras: 02 installs the parts we use
+bluez-hid2hci
+bluez-obex
+
+# Sound extras
+alsa-firmware
+alsa-plugins
+alsa-utils
+pavucontrol
+realtime-privileges
+sof-firmware
+
+# Graphics: 32-bit parts (only for Steam or Wine), OpenCL, old Intel video
+lib32-mesa
+lib32-opencl-mesa
+lib32-vulkan-intel
+opencl-mesa
+intel-media-sdk
+
+# Video and file preview extras
+gst-plugin-va
+ffmpegthumbnailer
+gst-libav
+gst-plugin-dav1d
+gst-plugin-pipewire
+gst-plugins-bad
+gst-plugins-ugly
+libdvdcss
+libgsf
+libopenraw
+poppler-glib
+vlc-plugins-all
+
+# Fonts: noto-fonts and noto-fonts-emoji stay
+awesome-terminal-fonts
+cantarell-fonts
+noto-fonts-cjk
+ttf-bitstream-vera
+ttf-dejavu
+ttf-liberation
+ttf-meslo-nerd
+ttf-opensans
+
+# Hardware tools
+cpupower
+dmidecode
+hdparm
+hwdetect
+hwinfo
+lsscsi
+mesa-utils
+sg3_utils
+smartmontools
+sysfsutils
+
+# Terminal tools
+accountsservice
+btop
+duf
+fastfetch
+glances
+meld
+micro
+nano-syntax-highlighting
+os-prober
+pkgfile
+plocate
+pv
+python-defusedxml
+python-packaging
+rebuild-detector
+reflector
+ripgrep
+rsync
+s-nail
+unrar
+vim
+wget
+xdg-user-dirs

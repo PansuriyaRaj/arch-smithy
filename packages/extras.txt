@@ -1,0 +1,14 @@
+# Simple extra apps from the normal repos. Put a # in front of a name to switch it off.
+# Installed by 10-install-extras.sh.
+
+claude-code
+telegram-desktop
+vlc
+vlc-plugin-ffmpeg        # without it vlc cannot play common formats such as MP4
+vlc-plugin-freetype      # subtitles
+pcmanfm                  # file manager, on trial
+gvfs                     # file manager: trash and USB drives
+gvfs-mtp                 # file manager: phones
+brave-origin-bin         # Chromium browser: Brave without the wallet, rewards and AI
+zen-browser-bin          # browser based on Firefox, on trial
+fish                     # friendlier shell; bash stays the login shell, dotfiles make the terminal open fish

@@ -1,0 +1,16 @@
+# Basics that work with any Wayland desktop. Nothing here is specific to Hyprland.
+
+# Processor and graphics
+intel-ucode              # processor fixes, loaded at boot
+intel-media-driver       # video playback on Intel graphics
+vulkan-intel             # Intel graphics
+
+# Tools
+wl-clipboard             # copy and paste from the terminal
+brightnessctl            # brightness keys
+xdg-desktop-portal-gtk   # open and save windows in apps
+xorg-xwayland            # older X11 apps
+bluez                    # Bluetooth
+bluez-utils              # Bluetooth: pairing from the terminal
+firefox                  # main browser
+gnome-keyring            # stores app sign-ins; 05-setup-login.sh unlocks it at login
