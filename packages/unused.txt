@@ -121,4 +121,3 @@ s-nail
 unrar
 vim
 wget
-xdg-user-dirs
