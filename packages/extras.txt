@@ -6,6 +6,7 @@ telegram-desktop
 vlc
 vlc-plugin-ffmpeg        # without it vlc cannot play common formats such as MP4
 vlc-plugin-freetype      # subtitles
+micro                    # simple text editor in the terminal, on trial
 pcmanfm                  # file manager, on trial
 gvfs                     # file manager: trash and USB drives
 gvfs-mtp                 # file manager: phones

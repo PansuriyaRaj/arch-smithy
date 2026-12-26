@@ -19,6 +19,8 @@ else skip "$dir is already here"; fi
 
 say "Applying them"
 bash "$dir/install.sh"
-[ -f ~/.config/hypr/hyprland.lua ] || die "~/.config/hypr/hyprland.lua is missing, so Hyprland would start without your settings. Add it to the dotfiles before you restart"
+# Hyprland makes its own default file, so it is not enough that the file exists: it must come from the dotfiles
+hypr=~/.config/hypr/hyprland.lua
+[[ -f $hypr && $(readlink -f "$hypr") == "$(readlink -f "$dir")"/* ]] || die "$hypr does not come from $dir, so Hyprland would start without your settings. Check the output of install.sh above"
 ok "the Hyprland config is in place"
 say "Done"

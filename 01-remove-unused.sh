@@ -22,6 +22,8 @@ ok "found ${#pkgs[@]}"
 say "Removing: ${pkgs[*]}"
 # turn the firewall off first, or it leaves a dead startup link behind
 if [[ " ${pkgs[*]} " == *" ufw "* ]]; then note "turning the firewall (ufw) off first"; sudo systemctl disable --now ufw; fi
+# the same for plocate's daily timer, or it shows up as a failed service
+if [[ " ${pkgs[*]} " == *" plocate "* ]]; then note "stopping the plocate timer first"; sudo systemctl disable --now plocate-updatedb.timer; fi
 # -u skips anything another package still needs, instead of stopping with an error
 sudo pacman -Rsu --noconfirm "${pkgs[@]}"
 ok "unused packages removed"

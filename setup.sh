@@ -22,7 +22,7 @@ done
 say "Checking the boot images"
 check_boot_images
 
-run "$REPO/12-check-system.sh" || die "the system check failed. Fix the FAIL lines above and run setup.sh again before you go on"
+run "$REPO/12-check-system.sh" || die "the system check failed. Fix the FAIL lines above, then run 12-check-system.sh again before you go on"
 
 if [ ! -d "/usr/lib/modules/$(uname -r)" ]; then
   note "the kernel was updated: do not hibernate, close the lid or unplug the internet before you restart"

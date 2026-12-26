@@ -100,12 +100,12 @@ sysfsutils
 
 # Terminal tools
 accountsservice
+alacritty                # the installer adds it; 03 installs kitty
 btop
 duf
 fastfetch
 glances
 meld
-micro
 nano-syntax-highlighting
 os-prober
 pkgfile

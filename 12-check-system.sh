@@ -20,7 +20,7 @@ check_app(){  # the same, for apps: only a warning
 }
 logind(){ busctl "$1" org.freedesktop.login1 /org/freedesktop/login1 org.freedesktop.login1.Manager "$2"; }
 main_is_default(){ tr -d '\0' < /sys/firmware/efi/efivars/LoaderEntryDefault-* | grep -q 'linux-cachyos\.conf$'; }
-nothing_failed(){ [ -z "$(systemctl --failed --no-legend)" ]; }
+failed_services(){ systemctl --failed --no-legend --plain | awk '{print $1}' | paste -sd ' '; }
 can_hibernate(){ [[ $(logind call CanHibernate) == *yes* ]]; }
 lid_hibernates(){ [[ $(logind get-property HandleLidSwitch) == *hibernate* ]]; }
 kernel_is_current(){ [ -d "/usr/lib/modules/$(uname -r)" ]; }   # an update deletes the files of the running kernel
@@ -55,7 +55,9 @@ check "closing the lid hibernates (07)" lid_hibernates
 
 say "Health"
 check "network service is running" systemctl is-active NetworkManager
-check "no failed services (see: systemctl --failed)" nothing_failed
+failed=$(failed_services)
+if [ -z "$failed" ]; then check "no failed services" true
+else check "failed services: $failed (details: systemctl status --failed)" false; fi
 if kernel_is_current; then ok "no restart needed"; good=$((good+1))
 else check_app "restart needed: the kernel was updated. Do not hibernate or close the lid before you restart" false; fi
 check "more than 5 GB free on /" space_left
