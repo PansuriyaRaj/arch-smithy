@@ -16,6 +16,7 @@ ffmpegthumbnailer        # file manager: video previews
 qview                    # simple image viewer, on trial
 xreader                  # PDF viewer, on trial
 dux-icons                # icon theme: Noctalia colours it from the wallpaper
+imagemagick              # Noctalia: the Wallhaven wallpaper plugin needs it
 brave-origin-bin         # Chromium browser: Brave without the wallet, rewards and AI
 zen-browser-bin          # browser based on Firefox, on trial
 fish                     # friendlier shell; bash stays the login shell, dotfiles make the terminal open fish
