@@ -64,7 +64,6 @@ intel-media-sdk
 
 # Video and file preview extras
 gst-plugin-va
-ffmpegthumbnailer
 gst-libav
 gst-plugin-dav1d
 gst-plugin-pipewire

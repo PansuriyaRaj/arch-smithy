@@ -10,6 +10,9 @@ micro                    # simple text editor in the terminal, on trial
 pcmanfm                  # file manager, on trial
 gvfs                     # file manager: trash and USB drives
 gvfs-mtp                 # file manager: phones
+xarchiver                # opens and extracts zip and tar files, also from the file manager
+zip                      # lets xarchiver create zip files
+ffmpegthumbnailer        # file manager: video previews
 qview                    # simple image viewer, on trial
 xreader                  # PDF viewer, on trial
 dux-icons                # icon theme: Noctalia colours it from the wallpaper
