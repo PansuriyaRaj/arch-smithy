@@ -15,3 +15,5 @@ bluez-utils              # Bluetooth: pairing from the terminal
 firefox                  # main browser
 gnome-keyring            # stores app sign-ins; 05-setup-login.sh unlocks it at login
 xdg-user-dirs            # makes Documents, Music, Pictures and Videos in your home folder at login
+adw-gtk-theme            # GTK apps: lets the dotfiles give them Noctalia's dark colours
+qt6ct                    # Qt apps: the same

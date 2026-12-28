@@ -10,6 +10,9 @@ micro                    # simple text editor in the terminal, on trial
 pcmanfm                  # file manager, on trial
 gvfs                     # file manager: trash and USB drives
 gvfs-mtp                 # file manager: phones
+qview                    # simple image viewer, on trial
+xreader                  # PDF viewer, on trial
+dux-icons                # icon theme: Noctalia colours it from the wallpaper
 brave-origin-bin         # Chromium browser: Brave without the wallet, rewards and AI
 zen-browser-bin          # browser based on Firefox, on trial
 fish                     # friendlier shell; bash stays the login shell, dotfiles make the terminal open fish
