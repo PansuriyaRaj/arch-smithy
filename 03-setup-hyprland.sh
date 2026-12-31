@@ -8,4 +8,6 @@ title "Installs Hyprland, the desktop, and its screen sharing."
 
 install hyprland xdg-desktop-portal-hyprland   # the second one is Hyprland's screen sharing
 install kitty   # the terminal, for both the default config and the dotfiles
-say "Done. Super+Q opens a terminal, Super+C closes a window. Super+R opens the launcher once 13 has added your dotfiles"
+say "Done. The shortcuts depend on your dotfiles (13):
+  Without them: Super+Q opens a terminal, Super+C closes a window
+  With them:    Super+Enter opens a terminal, Super+Q closes a window, tapping Super opens the launcher"
