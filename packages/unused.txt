@@ -102,7 +102,6 @@ accountsservice
 alacritty                # the installer adds it; 03 installs kitty
 btop
 duf
-fastfetch
 glances
 meld
 nano-syntax-highlighting

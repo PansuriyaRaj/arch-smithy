@@ -20,3 +20,5 @@ imagemagick              # Noctalia: the Wallhaven wallpaper plugin needs it
 brave-origin-bin         # Chromium browser: Brave without the wallet, rewards and AI
 zen-browser-bin          # browser based on Firefox, on trial
 fish                     # friendlier shell; bash stays the login shell, dotfiles make the terminal open fish
+fastfetch                # short system info when a terminal opens; the dotfiles set how it looks
+fortune-mod              # a short random quote for the terminal greeting
